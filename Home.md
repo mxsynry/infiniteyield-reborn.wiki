@@ -3,8 +3,8 @@
 Infinite Yield Reborn is an open-source admin commands script
 
 - [Website](https://iyr.lol)
-- [Discord](https://discord.gg/GFyD8RFYJq)
-
+- [Discord](https://discord.com/invite/bfYJcEwjt2)
+- [Discord (backup link)](https://discord.gg/GFyD8RFYJq)
 
 ### IYR Devs
 - **Reborn:** [_Real](https://github.com/fuckusfm)

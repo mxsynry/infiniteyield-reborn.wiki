@@ -1,11 +1,25 @@
 # Infinite Yield Reborn
 
-Infinite Yield Reborn is an open-source admin commands script created by Real, FurryBoy, AwesomeDudeIsHere, CasualDev and Azula.cs.
+Infinite Yield Reborn is an open-source admin commands script
 
 - [Website](https://iyr.lol)
 - [Discord](https://discord.gg/GFyD8RFYJq)
 
-## Main Loadstrings
+
+### IYR Devs
+- **Reborn:** [_Real](https://github.com/fuckusfm)
+- **Developer:** [FurryBoy](https://discordapp.com/users/773291558492438578)
+- **Developer:** [AwesomeDudeIsHere](https://github.com/AwesomeDudeIsHere)
+- **Developer:** [CasualDev](https://discordapp.com/users/1095404503647391754)
+- **Developer:** [Azula.cs](https://api.infiniteyieldreborn.xyz/)
+
+### IYR Contributors
+- **Contributor:** [Ry](https://github.com/ryxeleron)
+- **Contributor** [TheCoolestSmug](https://discordapp.com/users/807464610147598336)
+
+
+
+# Main Loadstrings
 
 --- 
 
@@ -15,7 +29,7 @@ Infinite Yield Reborn is an open-source admin commands script created by Real, F
 loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/source"))()
 ```
 
-## IYStore x IYR (NFSW Plugins Removed / Reorganized)
+## Infinite Store Reborn (NFSW Plugins Removed / Reorganized)
 
 ```lua
 loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/Infinite%20Store"))()
@@ -27,9 +41,15 @@ loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/m
 loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/IYRCMDBAR"))()
 ```
 
+## IYRCMDLine x IYStore
+
+```lua
+loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/verycoolcombinationofstoreandcmdbar"))()
+```
+
 ---
 
-## Scriptblox/Non-NSFW/SFW Loadstrings
+# Scriptblox/Non-NSFW/SFW Loadstrings
 
 --- 
 
@@ -39,7 +59,7 @@ loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/m
 loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/scriptblox/source"))()
 ```
 
-## IYStore x IYR (NFSW Plugins Removed / Reorganized)
+## Infinite Store Reborn (NFSW Plugins Removed / Reorganized)
 
 ```lua
 loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/scriptblox/Infinite%20Store"))()
@@ -49,4 +69,10 @@ loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/s
 
 ```lua
 loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/scriptblox/IYRCMDBAR"))()
+```
+
+## IYRCMDLine x IYStore
+
+```lua
+loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/scriptblox/verycoolcombinationofstoreandcmdbar"))()
 ```

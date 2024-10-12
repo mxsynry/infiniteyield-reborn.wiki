@@ -1,4 +1,5 @@
-# Infinite Yield Reborn
+# <h1 align="center">![IYR1](https://github.com/user-attachments/assets/3a9ca248-b931-41a9-b46e-b503f3c051f0)
+</h1>
 
 Infinite Yield Reborn is an open-source admin commands script
 

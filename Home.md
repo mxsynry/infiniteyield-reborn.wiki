@@ -27,25 +27,25 @@ Infinite Yield Reborn is an open-source admin commands script
 ## Stand-alone 
 
 ```lua
-loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/source"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RyXeleron/infiniteyield-reborn/refs/heads/master/source"))()
 ```
 
 ## Infinite Store Reborn (NFSW Plugins Removed / Reorganized)
 
 ```lua
-loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/Infinite%20Store"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RyXeleron/infiniteyield-reborn/refs/heads/master/Infinite%20Store"))()
 ```
 
 ## IYRCMDLine (Reconstructed)
 
 ```lua
-loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/IYRCMDBAR"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RyXeleron/infiniteyield-reborn/refs/heads/master/IYRCMDBAR"))()
 ```
 
 ## IYRCMDLine x IYStore
 
 ```lua
-loadstring(game:HttpGet("https://github.com/RyXeleron/infiniteyield-reborn/raw/master/verycoolcombinationofstoreandcmdbar"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RyXeleron/infiniteyield-reborn/refs/heads/master/verycoolcombinationofstoreandcmdbar"))()
 ```
 
 ---

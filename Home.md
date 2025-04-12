@@ -17,5 +17,5 @@ Infinite Yield Reborn is an open-source admin commands script inspired by EdgeIY
 - **Developer:** [Azula.cs](https://api.infiniteyieldreborn.xyz/) (Ex-Dev)
 
 ### IYR Contributors
-- **Contributor:** [Ry](https://github.com/ryxeleron)
+- **Contributor:** [Ry](https://github.com/mxsynry)
 - **Contributor** [TheCoolestSmug](https://discordapp.com/users/807464610147598336)
